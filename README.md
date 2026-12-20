@@ -12,6 +12,10 @@ Open, checked answers about mounting TVs and assembling furniture, gym equipment
 
 ## Guides
 
+### Cables
+
+- [Which HDMI cable does your TV need for 4K at 120Hz?](guides/hdmi-cable-for-4k.md) ([on profe.us](https://profe.us/guides/hdmi-cable-for-4k))
+
 ### TVs
 
 - [What Size TV Fits Your Viewing Distance?](guides/tv-size-viewing-distance.md) ([on profe.us](https://profe.us/guides/tv-size-viewing-distance))
