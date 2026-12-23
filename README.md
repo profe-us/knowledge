@@ -25,6 +25,7 @@ Open, checked answers about mounting TVs and assembling furniture, gym equipment
 - [Samsung The Frame: what is in the box, what to plan](guides/samsung-frame-what-to-know.md) ([on profe.us](https://profe.us/guides/samsung-frame-what-to-know))
 - [How High Should a TV Be Mounted on the Wall?](guides/tv-mounting-height.md) ([on profe.us](https://profe.us/guides/tv-mounting-height))
 - [What Size TV Fits Your Viewing Distance?](guides/tv-size-viewing-distance.md) ([on profe.us](https://profe.us/guides/tv-size-viewing-distance))
+- [VESA explained: look up the model, not the size](guides/tv-vesa.md) ([on profe.us](https://profe.us/guides/tv-vesa))
 
 ## Licence
 
