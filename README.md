@@ -16,6 +16,10 @@ Open, checked answers about mounting TVs and assembling furniture, gym equipment
 
 - [Which HDMI cable does your TV need for 4K at 120Hz?](guides/hdmi-cable-for-4k.md) ([on profe.us](https://profe.us/guides/hdmi-cable-for-4k))
 
+### Gym equipment
+
+- [How much room does a treadmill need?](guides/treadmill-space.md) ([on profe.us](https://profe.us/guides/treadmill-space))
+
 ### IKEA
 
 - [IKEA PAX: What Ceiling Height Do You Need?](guides/pax-ceiling-height.md) ([on profe.us](https://profe.us/guides/pax-ceiling-height))
